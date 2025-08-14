@@ -49,6 +49,10 @@
   width: 33%;
 }
 
+.acf-smart-button-fields .acf-field-post-object.acf-field .select2-container {
+  width: 100% !important;
+}
+
 .button-link-switch-text {
   display: inline-block;
   position: relative;
