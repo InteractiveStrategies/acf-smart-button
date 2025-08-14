@@ -1,12 +1,15 @@
 {
-  "name": "gillesgoetsch/acf-smart-button",
-  "version": "1.0.4",
+  "name": "interactivestrategies/acf-smart-button",
+  "version": "1.0.4.1",
   "description": "A simple, clean and lean ACF Field for internal and external links.",
   "keywords": ["wordpress", "plugin", "acf", "button"],
   "license": "GPLv2.0+",
   "authors": [{
     "name": "Gilles Goetsch",
     "homepage": "https://gillesgoetsch.ch"
+  },{
+    "name": "Chris Silich",
+    "homepage": "https://interactivestrategies.com"
   }],
   "type": "wordpress-plugin",
   "require": {
