@@ -2,6 +2,8 @@
 
 class acf_field_smart_button extends acf_field {
 
+	public $settings = array();
+	
 	/*
 	*  __construct
 	*

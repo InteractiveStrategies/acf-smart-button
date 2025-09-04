@@ -51,6 +51,7 @@
 
 .acf-smart-button-fields .acf-field-post-object.acf-field .select2-container {
   width: 100% !important;
+  max-width: 350px;
 }
 
 .button-link-switch-text {
